@@ -40,7 +40,7 @@ a coding apprentice on his way to become wizard🧙‍♂️🔮✨
 <!-- Markdown -->
 ## 😄 Meme of the day:
 <!-- DAILY-MEME-START -->
-<img src="https://media3.giphy.com/media/v1.Y2lkPWIyZDUxOTgwdDQya2ltM3A5MXcwOGVycjYzZHI3ZWM4eXI1NjFuN20zZmxhdmlycCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/eCqFYAVjjDksg/200.gif" alt="Daily Meme" width="400"/>
+<img src="https://media1.giphy.com/media/v1.Y2lkPWIyZDUxOTgwbzdjaWxxNXYxZTM5bzVqeXR0bjhmNmgyMjNreGZrZ2V4MmNodG5vdiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/awGA2x8j6BlgSAOG5e/200.gif" alt="Daily Meme" width="400"/>
 <!-- DAILY-MEME-END -->
 
 
